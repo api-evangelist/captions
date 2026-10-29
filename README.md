@@ -64,6 +64,192 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Captions is a company surfaced as a portfolio company of a16z and added to the API Evangelist network as a stub for enrichment. This profile is a lead awaiting the enrichment pipeline.
+Captions is an AI video editor and generator built by Mirage, an AI research company headquartered in New York City. The consumer and enterprise apps automate the most time-consuming parts of video production — cutting scenes, adding B-roll, inserting music and sound effects, generating and styling captions, dubbing into 30+ languages, correcting eye contact, and generating entirely new videos from a text prompt or a selfie via AI Avatars, AI Actors, and AI Twins. The Mirage Video API (api.mirage.app) exposes this pipeline to developers: asynchronous AI video generation, adding stylized captions to videos, caption-template discovery, text-to-speech audio, and meta text overlays. Authentication is a simple x-api-key header, keys are minted in the Mirage platform dashboard, and long-running jobs are polled for status.
 
-Backed by: a16z
+**Areas:** Company · Video · Artificial Intelligence · Video Editing · Video Generation · Captions · Subtitles · Text-to-Speech · AI Avatars · Content Creation · Media
+
+## Captions on APIs.io
+
+Everything profiled for Captions is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/captions/](https://apis.io/providers/captions/)** — or go straight to one of the APIs or properties below.
+
+### APIs (9)
+
+- [Captions Audio API](https://apis.io/apis/captions/captions-audio-api/) — The Audio API from Captions — 1 operation(s) for audio.
+- [Captions Health API](https://apis.io/apis/captions/captions-health-api/) — The health API from Captions — 1 operation(s) for health.
+- [Captions Internal API](https://apis.io/apis/captions/captions-internal-api/) — The internal API from Captions — 8 operation(s) for internal.
+- [Captions Meta Text Overlays API](https://apis.io/apis/captions/captions-meta-text-overlays-api/) — The Meta Text Overlays API from Captions — 2 operation(s) for meta text overlays.
+- [Captions Root API](https://apis.io/apis/captions/captions-root-api/) — The root API from Captions — 1 operation(s) for root.
+- [Captions Video Captions API](https://apis.io/apis/captions/captions-video-captions-api/) — The Video Captions API from Captions — 3 operation(s) for video captions.
+- [Captions Videos API](https://apis.io/apis/captions/captions-videos-api/) — The Videos API from Captions — 3 operation(s) for videos.
+- [Captions AI Ads API](https://apis.io/apis/captions/captions-ai-ads-api/) — Generate UGC-style AI advertising videos using AI creators
+- [Captions AI Creator API](https://apis.io/apis/captions/captions-ai-creator-api/) — Generate talking-head videos using community AI avatars or AI Twins
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [captions-mirage](https://apis.io/servers/captions/captions-mirage/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Captions Agentic Access](https://apis.io/agentic-access/captions/captions-agentic-access/)
+
+#### JSON Schema (3)
+
+The data models the API reads and writes.
+
+- [MACaptionTemplate](https://apis.io/schemas/captions/captions-caption-template/)
+- [CreatorJobPollResponse](https://apis.io/schemas/captions/captions-creator-job/)
+- [MAVideo](https://apis.io/schemas/captions/captions-video/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Captions Context](https://apis.io/jsonld/captions/captions-context/)
+
+#### Vocabulary (1)
+
+The provider's domain terms, defined.
+
+- [Captions Vocabulary](https://apis.io/vocabularies/captions/captions-vocabulary/)
+
+#### Examples (3)
+
+Example requests and responses.
+
+- [Captions Add Captions Example](https://apis.io/examples/captions/captions-add-captions-example/)
+- [Captions Creator Submit Example](https://apis.io/examples/captions/captions-creator-submit-example/)
+- [Captions Generate Video Example](https://apis.io/examples/captions/captions-generate-video-example/)
+
+#### Collections (9)
+
+Postman and Open Collection request collections.
+
+- [Captions AI Creator & AI Ads API](https://apis.io/collections/captions/open-captions-ai-ads-api/)
+- [Captions & AI Ads AI Creator API](https://apis.io/collections/captions/open-captions-ai-creator-api/)
+- [Mirage Video Audio API](https://apis.io/collections/captions/open-captions-audio-api/)
+- [Mirage Video Audio health API](https://apis.io/collections/captions/open-captions-health-api/)
+- [Mirage Video Audio internal API](https://apis.io/collections/captions/open-captions-internal-api/)
+- [Mirage Video Audio Meta Text Overlays API](https://apis.io/collections/captions/open-captions-meta-text-overlays-api/)
+- [Mirage Video Audio root API](https://apis.io/collections/captions/open-captions-root-api/)
+- [Mirage Video Audio Video Captions API](https://apis.io/collections/captions/open-captions-video-captions-api/)
+- [Mirage Video Audio Videos API](https://apis.io/collections/captions/open-captions-videos-api/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Captions Mirage Overlay](https://apis.io/overlays/captions/captions-mirage-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Captions — jsonschema rules](https://apis.io/rules/captions/captions-jsonschema-spectral-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Captions Authentication](https://apis.io/security/captions/captions-authentication/)
+- [Captions Domain Security](https://apis.io/security/captions/captions-domain-security/)
+
+#### Plans and pricing (2)
+
+Published plans, tiers and prices.
+
+- [Captions Plans](https://apis.io/plans/captions/captions-plans/)
+- [Captions Plans Pricing](https://apis.io/plans/captions/captions-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Captions Rate Limits](https://apis.io/rate-limits/captions/captions-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Captions Finops](https://apis.io/finops/captions/captions-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://captions.ai)
+- [Documentation](https://captions.ai/help/docs/api/overview)
+- [Getting started](https://captions.ai/help)
+- [API reference](https://captions.ai/help/api-reference)
+- [Pricing](https://captions.ai/pricing)
+- [Sign up](https://captions.ai/signup)
+- [Support](https://captions.ai/help)
+- [Changelog](https://captions.ai/help/whats-new)
+- [Blog](https://captions.ai/blog)
+- [Compliance](https://captions.ai/solutions/enterprise)
+- [Terms of service](https://mirage.app/legal/captions-terms)
+- [Privacy policy](https://mirage.app/legal/privacy-policy)
+- [GitHub](https://github.com/captions-ai)
+- [Status](https://mirage.statuspage.io)
+
+## API Evangelist rating
+
+**Kin Score 54.6** — strong · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 49.0 |
+| Contract governance | 41.7 |
+| Operational transparency | 42.1 |
+| Developer ergonomics | 58.9 |
+| Access clarity | 60.5 |
+
+**Agent readiness 33.1** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | derived (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 27.3** — AI & Biometrics
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/captions/](https://apis.io/providers/captions/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Captions: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/captions/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
