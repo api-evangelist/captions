@@ -72,7 +72,7 @@ Captions is an AI video editor and generator built by Mirage, an AI research com
 
 Everything profiled for Captions is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/captions/](https://apis.io/providers/captions/)** — or go straight to one of the APIs or properties below.
 
-### APIs (9)
+### APIs (12)
 
 - [Captions Audio API](https://apis.io/apis/captions/captions-audio-api/) — The Audio API from Captions — 1 operation(s) for audio.
 - [Captions Health API](https://apis.io/apis/captions/captions-health-api/) — The health API from Captions — 1 operation(s) for health.
@@ -83,6 +83,9 @@ Everything profiled for Captions is published on APIs.io rather than in this rep
 - [Captions Videos API](https://apis.io/apis/captions/captions-videos-api/) — The Videos API from Captions — 3 operation(s) for videos.
 - [Captions AI Ads API](https://apis.io/apis/captions/captions-ai-ads-api/) — Generate UGC-style AI advertising videos using AI creators
 - [Captions AI Creator API](https://apis.io/apis/captions/captions-ai-creator-api/) — Generate talking-head videos using community AI avatars or AI Twins
+- [Captions Catalog API](https://apis.io/apis/captions/captions-catalog-api/) — The Catalog API from Captions — 2 operation(s) for catalog.
+- [Captions Internal Fal API](https://apis.io/apis/captions/captions-internal-fal-api/) — The internal-fal API from Captions — 5 operation(s) for internal-fal.
+- [Captions Videos v2 API](https://apis.io/apis/captions/captions-videos-v2-api/) — The Videos v2 API from Captions — 2 operation(s) for videos v2.
 
 ### Published properties
 
@@ -100,13 +103,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Captions Agentic Access](https://apis.io/agentic-access/captions/captions-agentic-access/)
 
-#### JSON Schema (3)
+#### JSON Schema (31)
 
 The data models the API reads and writes.
 
+- [AdsSubmitRequest](https://apis.io/schemas/captions/captions-ads-submit-request/)
+- [ApiKeyInfo](https://apis.io/schemas/captions/captions-api-key-info/)
+- [Body_create_captioned_video_v1_videos_captions_post](https://apis.io/schemas/captions/captions-body-create-captioned-video-v1-videos-captions-post/)
+- [Body_create_meta_text_overlay_v1_meta_text_overlays_post](https://apis.io/schemas/captions/captions-body-create-meta-text-overlay-v1-meta-text-overlays-post/)
+- [Body_create_video_generation_v1_videos_post](https://apis.io/schemas/captions/captions-body-create-video-generation-v1-videos-post/)
 - [MACaptionTemplate](https://apis.io/schemas/captions/captions-caption-template/)
+- [CatalogPage[PublicAvatar]](https://apis.io/schemas/captions/captions-catalog-page-public-avatar/)
+- [CatalogPage[PublicVoice]](https://apis.io/schemas/captions/captions-catalog-page-public-voice/)
+- [CreateApiKeyResponse](https://apis.io/schemas/captions/captions-create-api-key-response/)
 - [CreatorJobPollResponse](https://apis.io/schemas/captions/captions-creator-job/)
-- [MAVideo](https://apis.io/schemas/captions/captions-video/)
+- [CreatorListResponse](https://apis.io/schemas/captions/captions-creator-list-response/)
+- [CreatorSubmitRequest](https://apis.io/schemas/captions/captions-creator-submit-request/)
+- [FalBridgeLifecycleResponse](https://apis.io/schemas/captions/captions-fal-bridge-lifecycle-response/)
+- [FalBridgeReferenceToVideoRequest](https://apis.io/schemas/captions/captions-fal-bridge-reference-to-video-request/)
+- [FalBridgeStatusResponse](https://apis.io/schemas/captions/captions-fal-bridge-status-response/)
+- [FalBridgeSubmitResponse](https://apis.io/schemas/captions/captions-fal-bridge-submit-response/)
+- [FalBridgeTextToVideoRequest](https://apis.io/schemas/captions/captions-fal-bridge-text-to-video-request/)
+- [MACaptionTemplate](https://apis.io/schemas/captions/captions-macaption-template/)
+- [MACaptionTemplateList](https://apis.io/schemas/captions/captions-macaption-template-list/)
+- [MAVideo](https://apis.io/schemas/captions/captions-mavideo/)
+- [MetaTextOverlay](https://apis.io/schemas/captions/captions-meta-text-overlay/)
+- [MirageVideoAPIV2Video](https://apis.io/schemas/captions/captions-mirage-video-apiv2-video/)
+- [PollRequest](https://apis.io/schemas/captions/captions-poll-request/)
+- [PollResponse](https://apis.io/schemas/captions/captions-poll-response/)
+- [RateLimitOverrideCreateRequest](https://apis.io/schemas/captions/captions-rate-limit-override-create-request/)
+- …and 6 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -148,11 +174,12 @@ OpenAPI overlays, including conversational phrasing for each operation.
 
 - [Captions Mirage Overlay](https://apis.io/overlays/captions/captions-mirage-overlay/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Captions — jsonschema rules](https://apis.io/rules/captions/captions-jsonschema-spectral-rules/)
+- [Captions API Rules](https://apis.io/rules/captions/captions-rules/)
 
 #### Security (2)
 
@@ -201,29 +228,29 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 54.6** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 57.1** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 49.0 |
+| Contract quality | 57.0 |
 | Contract governance | 41.7 |
-| Operational transparency | 42.1 |
+| Operational transparency | 40.5 |
 | Developer ergonomics | 58.9 |
-| Access clarity | 60.5 |
+| Access clarity | 68.1 |
 
-**Agent readiness 33.1** — agent-ready
+**Agent readiness 36.8** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | derived (partial credit) |
-| Reversibility Documented | — |
+| Reversibility Documented | documented (partial credit) |
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | verified |
 | Error Semantics | verified |
-| OpenAPI Examples | — |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | derived (partial credit) |
@@ -237,8 +264,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 27.3** — AI & Biometrics
+**Regulatory alignment 21.8** — AI & Biometrics
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/captions/](https://apis.io/providers/captions/).
 
